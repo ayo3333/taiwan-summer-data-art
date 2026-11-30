@@ -184,7 +184,17 @@ The current focus is on validating the research foundation and testing the feasi
 
 ## 10. Repository Structure
 
-text taiwan-summer-data-art/ │ ├── README.md ├── PROJECT_CONTEXT.md │ ├── data/             # Data documentation and metadata ├── docs/             # Research and methodology documentation ├── notebooks/        # Data exploration and analysis ├── scripts/          # Data processing and diagnostic scripts └── visualization/    # Interactive visualization development  
+taiwan-summer-data-art/
+│
+├── README.md
+├── PROJECT_CONTEXT.md
+│
+├── data/
+├── docs/
+├── notebooks/
+├── scripts/
+└── visualization/
+  
 The directories above represent the planned structure and will be added as development progresses.
 
 ## 11. Project Principles
