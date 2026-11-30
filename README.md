@@ -183,8 +183,17 @@ The objective is to establish a reproducible workflow in which AI accelerates te
 The current focus is on validating the research foundation and testing the feasibility of the proposed artistic implementation.
 
 ## 10. Repository Structure
-html <pre> taiwan-summer-data-art/ │ ├── README.md ├── PROJECT_CONTEXT.md │ ├── data/ ├── docs/ ├── notebooks/ ├── scripts/ └── visualization/ </pre> 
-  
+
+taiwan-summer-data-art/
+│
+├── README.md
+├── PROJECT_CONTEXT.md
+│
+├── data/
+├── docs/
+├── notebooks/
+├── scripts/
+└── visualization/
 The directories above represent the planned structure and will be added as development progresses.
 
 ## 11. Project Principles
